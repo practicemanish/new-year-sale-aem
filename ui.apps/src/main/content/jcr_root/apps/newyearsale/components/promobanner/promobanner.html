@@ -1,0 +1,13 @@
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html"
+     data-sly-call="${clientlib.css @ categories='newyearsale.site'}"></sly>
+<section class="promo" data-sly-test="${properties.heading}">
+    <img class="promo__image" data-sly-test="${properties.imagePath}"
+         src="${properties.imagePath}" alt="${properties.altText}">
+    <div class="promo__content">
+        <h1>${properties.heading}</h1>
+        <p data-sly-test="${properties.subheading}">${properties.subheading}</p>
+        <a class="promo__button" data-sly-test="${properties.link && properties.buttonText}"
+           href="${properties.link @ extension='html'}">${properties.buttonText}</a>
+    </div>
+</section>
+<p data-sly-test="${!properties.heading && wcmmode.edit}">Configure the Promo Banner</p>

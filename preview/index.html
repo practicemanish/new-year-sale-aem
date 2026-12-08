@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Year Sale</title>
+  <link rel="stylesheet" href="../ui.apps/src/main/content/jcr_root/apps/newyearsale/clientlibs/site/css/style.css">
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    .grid { display: grid; gap: 16px; padding: 24px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    header, footer { padding: 16px 24px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header><strong>ShopDemo</strong></header>
+  <main>
+    <section class="promo" id="top">
+      <div class="promo__content">
+        <h1>New Year Sale 2027</h1>
+        <p>Up to 50% off for a limited time</p>
+        <a class="promo__button" href="#offers">Shop Now</a>
+      </div>
+    </section>
+    <div class="grid" id="offers">
+      <article class="offer"><span class="offer__badge">40% OFF</span><h2>Electronics</h2><p>Headphones, speakers and smart watches.</p></article>
+      <article class="offer"><span class="offer__badge">50% OFF</span><h2>Fashion</h2><p>Winter wear and festive styles.</p></article>
+      <article class="offer"><span class="offer__badge">30% OFF</span><h2>Home</h2><p>Decor and kitchen essentials.</p></article>
+    </div>
+  </main>
+  <footer>Demo project. Offers are fictional.</footer>
+</body>
+</html>
